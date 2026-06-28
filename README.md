@@ -45,5 +45,5 @@ The generated dataset contains **7 core data points** for every company:
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/Aarish-ansari/AmbitionBox-Company-Scraper.git](https://github.com/Aarish-ansari/AmbitionBox-Company-Scraper.git)
+   (https://github.com/Aarish-ansari/AmbitionBox-Company-Scraper.git)
    
